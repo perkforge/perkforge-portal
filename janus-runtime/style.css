@@ -23,3 +23,19 @@ main{width:min(100%,var(--janus-canvas,3200px));max-width:none;padding-inline:cl
 .simulation-banner {position:sticky;top:0;z-index:10;background:#412c00;color:#fff;padding:12px;font-weight:bold} #decision-card {white-space:pre-line;overflow-wrap:anywhere} nav {padding:12px} * {box-sizing:border-box} input,select {max-width:100%;min-width:0} .janus-pane {min-width:0} main {max-width:100%} @media(max-width:767px){.janus-panes,.grid,.stats,.selection,.context-strip {display:grid;grid-template-columns:minmax(0,1fr)} .task-row {display:flex;flex-wrap:wrap} .layout-controls input {pointer-events:none} .flow {flex-wrap:wrap} header {flex-wrap:wrap} h1 {overflow-wrap:anywhere}}
 
 @media(min-width:851px){.janus-panes{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(var(--janus-pane-min,480px),calc((100% - 36px)/4))),1fr))}}
+
+/* Crew-first overview: role roster, not a live activity monitor. */
+.crew-overview{max-width:1280px;margin:0 auto 24px;background:#101e2b;border-color:#34566b}
+.crew-overview h2{margin:6px 0;color:#dbeaf4;font-size:clamp(22px,3vw,32px)}
+.crew-overview .fine{margin:4px 0 14px;font-size:13px}
+.crew-roster,.crew-status{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 12px;padding:0;list-style:none}
+.crew-roster li,.crew-status>div{min-width:0;padding:10px 12px;border:1px solid #34566b;border-radius:8px;background:#0b1522;display:grid;gap:4px}
+.crew-roster strong{color:#78d9ed;font-size:14px}
+.crew-roster span,.crew-status dt{font-size:12px;color:#b2c5d3}
+.crew-status dd{margin:0;font-size:14px;font-weight:700}
+.crew-disclosure{border-top:1px solid #34566b;padding-top:8px}
+.crew-disclosure summary{cursor:pointer;min-height:44px;padding:12px 8px;color:#f1c476;font-weight:700;border-radius:6px;background:#192325;scroll-margin-top:110px}
+.crew-disclosure summary:focus-visible{outline:3px solid #6ce6ff;outline-offset:3px}
+.crew-disclosure[open] h2{font-size:20px;margin-top:16px}
+@media(max-width:850px){.crew-roster,.crew-status{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:380px){.crew-overview{padding:12px}.crew-roster li,.crew-status>div{padding:8px}}

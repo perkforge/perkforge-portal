@@ -52,6 +52,20 @@ try {
       await page.goto(`${origin}/fixture/`);
       await page.getByRole('heading', {name: 'Local fixture plan', exact: true}).waitFor();
       assert.match(await page.locator('#decision-card').textContent(), /HOLD/);
+      const overview = page.locator('#crew-overview');
+      assert.ok(await overview.isVisible());
+      assert.match(await overview.innerText(), /Backlog status.*Synthetic/s);
+      assert.match(await overview.innerText(), /Observed execution.*Unknown/s);
+      assert.match(await overview.innerText(), /Decision state.*HOLD/s);
+      assert.match(await overview.innerText(), /Verified owner actions.*0/s);
+      assert.equal(await page.locator('#decision-card').isVisible(), false);
+      const disclosure = page.locator('#decision-details > summary');
+      if (width < 768) await disclosure.click();
+      else { await disclosure.focus(); await page.keyboard.press('Enter'); }
+      assert.ok(await page.locator('#decision-card').isVisible());
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `expanded page overflow at ${width}`);
+      await disclosure.click();
+      assert.equal(await page.locator('#decision-card').isVisible(), false);
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `page overflow at ${width}`);
       for (const id of ['canvas', 'pane']) assert.equal(await page.locator(`#${id}-width`).isDisabled(), width < 768);
     });

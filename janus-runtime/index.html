@@ -1,7 +1,28 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PerkForge Janus | Lifecycle Command Center</title><link rel="stylesheet" href="style.css"></head>
 <body><aside class="simulation-banner">OFFLINE SIMULATION — no live connection, no operational approvals or evidence</aside><header><div class="brand">◈ PERKFORGE <span>/ JANUS</span></div><span class="pill">OFFLINE · SIMULATION</span></header>
-<nav aria-label="Portal"><a href="/">Back to Portal</a> <button id="sign-out" type="button">Sign out</button> <span id="portal-session">Checking portal session</span></nav><p id="storage-notice" role="status"></p><main><section class="panel"><h2>Synthetic Merge Decision Card · OFFLINE SIMULATION</h2><div id="decision-card" aria-live="polite"></div></section><section class="hero"><div><p class="eyebrow">PLATFORM OPERATIONS / LIFECYCLE</p><h1>JANUS <small> / Platform Lifecycle Command Center</small></h1><p>Plan new clusters and initial installations, or review version dependencies and recovery readiness before each controlled upgrade.</p></div><div class="hero-tag"><span>JANUARY 2027</span><strong>Review workspace</strong><small>No live cluster connection</small></div></section>
+<nav aria-label="Portal"><a href="/">Back to Portal</a> <button id="sign-out" type="button">Sign out</button> <span id="portal-session">Checking portal session</span></nav><p id="storage-notice" role="status"></p><main><section id="crew-overview" class="panel crew-overview" aria-labelledby="crew-heading">
+  <p class="eyebrow">JANUS / OFFLINE SIMULATION</p>
+  <h2 id="crew-heading">Crew &amp; activity</h2>
+  <p class="fine">Synthetic role roster · no observed activity feed connected.</p>
+  <ul class="crew-roster" aria-label="Synthetic crew roles">
+    <li><strong>Platform owner</strong><span>Human review authority</span></li>
+    <li><strong>Architect</strong><span>Plan and review</span></li>
+    <li><strong>Implementation agent</strong><span>Build/test artifacts</span></li>
+    <li><strong>Independent verifier</strong><span>Separate evidence</span></li>
+  </ul>
+  <dl class="crew-status">
+    <div><dt>Backlog status</dt><dd>Synthetic · local fixture only</dd></div>
+    <div><dt>Observed execution</dt><dd>Unknown · no feed</dd></div>
+    <div><dt>Decision state</dt><dd class="warn">HOLD · synthetic advisory</dd></div>
+    <div><dt>Verified owner actions</dt><dd>0 · none verified</dd></div>
+  </dl>
+  <details id="decision-details" class="crew-disclosure">
+    <summary>View decision detail · HOLD</summary>
+    <h2>Synthetic Merge Decision Card · OFFLINE SIMULATION</h2>
+    <div id="decision-card" aria-live="polite"></div>
+  </details>
+</section><section class="hero"><div><p class="eyebrow">PLATFORM OPERATIONS / LIFECYCLE</p><h1>JANUS <small> / Platform Lifecycle Command Center</small></h1><p>Plan new clusters and initial installations, or review version dependencies and recovery readiness before each controlled upgrade.</p></div><div class="hero-tag"><span>JANUARY 2027</span><strong>Review workspace</strong><small>No live cluster connection</small></div></section>
 <nav class="workflow-tabs" aria-label="Lifecycle workflow"><button id="upgrade-mode" type="button" aria-pressed="true">Day 2 · Upgrade existing cluster</button><button id="install-mode" type="button" aria-pressed="false">Day 0/1 · New cluster &amp; initial install</button></nav><section id="install-context" class="panel" hidden><p class="eyebrow">NEW CLUSTER / PLAN</p><h2>Define a disposable target</h2><p class="fine">Synthetic selection only. An impact profile is a configuration selection, not accreditation. No provisioning or credentials.</p><div class="selection"><label>Synthetic-only target name <input id="target-name" value="rehearsal-demo" maxlength="40"></label><label>Environment <select id="environment"><option>Disposable rehearsal</option><option>Development</option><option>Staging</option><option>Production candidate (planning only)</option></select></label><label>Infrastructure <select id="provider"><option>RHEL / RKE2</option><option>AWS reference (unprovisioned)</option></select></label><label>Profile <select id="profile"><option>IL2 configuration</option><option>Custom profile (not validated)</option></select></label></div><p id="target-summary" class="fine"></p></section><div class="banner"><strong>Planning snapshot, not live status.</strong> Version candidates come from published planning documents. All actions are local simulations; no GitHub credentials, API calls, approvals or upgrades are performed.</div>
 <section class="janus-workbench" aria-label="Engineering workspace">
 <div class="heading"><div><p class="eyebrow">COMMAND WORKSPACE / PERSISTENT LOCAL PREVIEW</p><h2>Mission control</h2></div><span class="pill amber">DEMO DATA · DISCONNECTED</span></div>

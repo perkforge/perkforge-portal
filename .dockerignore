@@ -13,3 +13,6 @@
 !architecture/public/**
 !scripts/
 !scripts/architecture-model.mjs
+
+!janus-runtime/
+!janus-runtime/**

@@ -18,6 +18,7 @@ COPY --from=build --chown=1000:1000 /app/node_modules ./node_modules
 COPY --from=build --chown=1000:1000 /app/dist ./dist
 COPY --chown=1000:1000 package.json ./
 COPY --chown=1000:1000 server ./server
+COPY --chown=1000:1000 janus-runtime/index.html janus-runtime/style.css janus-runtime/app.mjs janus-runtime/model.mjs janus-runtime/workspace.mjs janus-runtime/workspace-model.mjs janus-runtime/fixture.mjs janus-runtime/session.mjs ./janus-runtime/
 USER 1000:1000
 EXPOSE 3000
 CMD ["node", "server/index.mjs"]

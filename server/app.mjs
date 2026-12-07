@@ -3,6 +3,7 @@ import cookie from '@fastify/cookie';
 import helmet from '@fastify/helmet';
 import rateLimit from '@fastify/rate-limit';
 import staticFiles from '@fastify/static';
+import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import * as oidc from 'openid-client';
 import { createRemoteJWKSet } from 'jose';
@@ -43,15 +44,27 @@ export async function buildApp(config, options = {}) {
     if (req.headers.origin !== config.origin || !s || !equal(req.headers['x-csrf-token'], s.csrf)) { reply.code(403).send({ error: 'Request rejected' }); return false; }
     return true;
   }
+  const janusAllowed = p => config.accessPolicy === 'platform-admins' && Array.isArray(p?.groups) && p.groups.includes('/platform/admins');
+  const janusManifest = { '': 'text/html', 'index.html': 'text/html', 'style.css': 'text/css', 'app.mjs': 'application/javascript', 'model.mjs': 'application/javascript', 'workspace.mjs': 'application/javascript', 'workspace-model.mjs': 'application/javascript', 'fixture.mjs': 'application/javascript', 'session.mjs': 'application/javascript' };
+  async function admitJanus(req, reply) {
+    const s = session(req);
+    if (!s?.token) return reply.code(401).send({ error: 'Sign in at /' });
+    try { if (janusAllowed(await verify(s.token))) return; }
+    catch { sessions.delete(req.cookies[cookieName]); reply.clearCookie(cookieName, cookieOptions); }
+    return reply.code(403).send({ error: 'Access denied' });
+  }
+  for (const [name, mime] of Object.entries(janusManifest)) app.get('/janus/' + name, { onRequest: admitJanus }, async (_req, reply) => reply.type(mime).send(await readFile(new URL('../janus-runtime/' + (name || 'index.html'), import.meta.url))));
+  app.get('/janus', { onRequest: admitJanus }, async (_req, reply) => reply.redirect('/janus/'));
+  app.get('/janus/*', { onRequest: admitJanus }, async (_req, reply) => reply.code(404).send({ error: 'Not found' }));
   app.get('/healthz', async () => ({ status: 'ok' }));
   app.get('/auth/session', async (req, reply) => {
     let s = session(req);
     if (s?.token) {
-      try { const p = await verify(s.token); return { authenticated: true, user: { name: String(p.preferred_username || p.sub).slice(0, 100) }, expiresAt: s.expires, csrf: s.csrf }; }
+      try { const p = await verify(s.token); return { authenticated: true, janusAllowed: janusAllowed(p), user: { name: String(p.preferred_username || p.sub).slice(0, 100) }, expiresAt: s.expires, csrf: s.csrf }; }
       catch { sessions.delete(req.cookies[cookieName]); s = undefined; }
     }
     if (!s) { const id = sessions.create({ csrf: random() }, 600_000); setCookie(reply, id, 600_000); s = sessions.get(id); }
-    return { authenticated: false, loginConfigured: Boolean(config.issuer), csrf: s.csrf };
+    return { authenticated: false, janusAllowed: false, loginConfigured: Boolean(config.issuer), csrf: s.csrf };
   });
   app.post('/auth/login', async (req, reply) => {
     if (!csrf(req, reply)) return;

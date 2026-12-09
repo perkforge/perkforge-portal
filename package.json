@@ -15,7 +15,7 @@
     "check": "npm run lint && npm run build && npm test",
     "architecture:source": "node scripts/architecture-model.mjs",
     "architecture:validate": "node scripts/architecture-model.mjs --check && likec4 validate architecture/public",
-    "architecture:generate": "npm run architecture:validate && likec4 codegen react architecture/public -o src/architecture/likec4.generated.js",
+    "architecture:generate": "npm run architecture:validate && likec4 codegen react architecture/public --no-use-dot -o src/architecture/likec4.generated.js",
     "architecture:standalone": "npm run architecture:validate && likec4 build architecture/public -o dist-architecture --use-hash-history --theme dark --title \"PerkForge Platform Explorer\""
   },
   "dependencies": {

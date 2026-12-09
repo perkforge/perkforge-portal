@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { buildApp } from '../server/app.mjs';
 import { Sessions } from '../server/security.mjs';
-const files = ['', 'index.html', 'style.css', 'app.mjs', 'model.mjs', 'workspace.mjs', 'workspace-model.mjs', 'fixture.mjs', 'session.mjs'];
+const files = ['', 'index.html', 'style.css', 'app.mjs', 'model.mjs', 'workspace.mjs', 'workspace-model.mjs', 'fixture.mjs', 'session.mjs', 'sign-out.mjs'];
 test('Janus document and manifest enforce cookie, policy and exact group on GET/HEAD', async t => {
  for (const policy of ['home','platform-admins']) {
   const sessions = new Sessions(); let principal = {groups:['/platform/admins','/tenants/home/viewers']};

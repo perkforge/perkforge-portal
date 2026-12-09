@@ -11,7 +11,7 @@ const nav = /<nav aria-label="Portal">.*?<\/nav>/s;
 const sessionScript = '<script type="module" src="session.mjs"></script>';
 assert.match(source, nav);
 assert.ok(source.includes(sessionScript));
-const fixture = source.replace(nav, '<p>Local synthetic fixture — no sign-in or session</p>').replace(sessionScript, '');
+const fixture = source.replace(nav, '<p>Local synthetic fixture — no sign-in or session</p>').replace(sessionScript, '').replace('<main inert>', '<main>');
 const assets = new Map([['/fixture/', ['text/html; charset=utf-8', fixture]]]);
 for (const name of ['style.css', 'app.mjs', 'fixture.mjs', 'model.mjs', 'workspace.mjs', 'workspace-model.mjs']) {
   assets.set(`/fixture/${name}`, [name.endsWith('.css') ? 'text/css' : 'text/javascript', await readFile(new URL(name, runtime))]);
@@ -84,6 +84,17 @@ try {
     const before = await order();
     await page.getByRole('button', {name: 'Move Local fixture plan later', exact: true}).click();
     assert.deepEqual(await order(), [before[1], before[0], ...before.slice(2)]);
+    assert.ok(await page.getByRole("button", {name: "Move Local fixture plan later", exact: true}).evaluate(e => e === document.activeElement));
+  });
+  await check('task selectors have names and retain keyboard focus', async () => {
+    const owner = page.getByRole('combobox', {name: 'Task 1 owner', exact: true});
+    await owner.focus();
+    await owner.selectOption('Independent verifier');
+    assert.ok(await owner.evaluate(e => e === document.activeElement));
+    const status = page.getByRole('combobox', {name: 'Task 1 status', exact: true});
+    await status.focus();
+    await status.selectOption('Review requested');
+    assert.ok(await status.evaluate(e => e === document.activeElement));
   });
   const syntheticTitle = 'SYNTHETIC MEMORY ONLY';
   await check('synthetic text remains in memory', async () => {

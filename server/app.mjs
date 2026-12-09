@@ -45,7 +45,7 @@ export async function buildApp(config, options = {}) {
     return true;
   }
   const janusAllowed = p => config.accessPolicy === 'platform-admins' && Array.isArray(p?.groups) && p.groups.includes('/platform/admins');
-  const janusManifest = { '': 'text/html', 'index.html': 'text/html', 'style.css': 'text/css', 'app.mjs': 'application/javascript', 'model.mjs': 'application/javascript', 'workspace.mjs': 'application/javascript', 'workspace-model.mjs': 'application/javascript', 'fixture.mjs': 'application/javascript', 'session.mjs': 'application/javascript' };
+  const janusManifest = { '': 'text/html', 'index.html': 'text/html', 'style.css': 'text/css', 'app.mjs': 'application/javascript', 'model.mjs': 'application/javascript', 'workspace.mjs': 'application/javascript', 'workspace-model.mjs': 'application/javascript', 'fixture.mjs': 'application/javascript', 'session.mjs': 'application/javascript', 'sign-out.mjs': 'application/javascript' };
   async function admitJanus(req, reply) {
     const s = session(req);
     if (!s?.token) return reply.code(401).send({ error: 'Sign in at /' });

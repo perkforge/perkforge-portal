@@ -13,7 +13,7 @@ model {
     metadata {
       status "unverified"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color slate }
     rke2 = system "RKE2" {
@@ -23,7 +23,7 @@ model {
       metadata {
         status "unverified"
         owner "Platform Engineering · reviewed in source; owner content review pending"
-        review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+        review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
       }
       style { color slate }
     }
@@ -34,7 +34,7 @@ model {
       metadata {
         status "current"
         owner "Platform Engineering · reviewed in source; owner content review pending"
-        review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+        review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
       }
       style { color green }
     }
@@ -45,7 +45,7 @@ model {
       metadata {
         status "unverified"
         owner "Platform Engineering · reviewed in source; owner content review pending"
-        review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+        review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
       }
       style { color slate }
     }
@@ -56,7 +56,7 @@ model {
       metadata {
         status "unverified"
         owner "Platform Engineering · reviewed in source; owner content review pending"
-        review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+        review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
       }
       style { color slate }
     }
@@ -67,7 +67,7 @@ model {
       metadata {
         status "unverified"
         owner "Platform Engineering · reviewed in source; owner content review pending"
-        review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+        review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
       }
       style { color slate }
     }
@@ -78,7 +78,7 @@ model {
       metadata {
         status "unverified"
         owner "Platform Engineering · reviewed in source; owner content review pending"
-        review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+        review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
       }
       style { color slate }
     }
@@ -89,7 +89,7 @@ model {
       metadata {
         status "current"
         owner "Platform Engineering · reviewed in source; owner content review pending"
-        review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+        review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
       }
       style { color green }
     }
@@ -101,7 +101,7 @@ model {
     metadata {
       status "unverified"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color slate }
     workload = system "Tenant workloads" {
@@ -111,7 +111,7 @@ model {
       metadata {
         status "unverified"
         owner "Platform Engineering · reviewed in source; owner content review pending"
-        review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+        review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
       }
       style { color slate }
     }
@@ -122,7 +122,7 @@ model {
       metadata {
         status "unverified"
         owner "Platform Engineering · reviewed in source; owner content review pending"
-        review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+        review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
       }
       style { color slate }
     }
@@ -134,7 +134,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -145,7 +145,7 @@ model {
     metadata {
       status "planned"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color amber }
   }
@@ -156,7 +156,7 @@ model {
     metadata {
       status "planned"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color amber }
   }
@@ -167,7 +167,7 @@ model {
     metadata {
       status "planned"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color amber }
   }
@@ -178,7 +178,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -189,7 +189,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -200,7 +200,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -211,7 +211,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -222,7 +222,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -233,7 +233,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -244,7 +244,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -255,7 +255,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -266,7 +266,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -277,7 +277,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -288,7 +288,7 @@ model {
     metadata {
       status "unverified"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color slate }
   }
@@ -299,7 +299,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -310,7 +310,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -321,7 +321,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -332,7 +332,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -343,7 +343,7 @@ model {
     metadata {
       status "unverified"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color slate }
   }
@@ -354,7 +354,7 @@ model {
     metadata {
       status "planned"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color amber }
   }
@@ -365,7 +365,7 @@ model {
     metadata {
       status "planned"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color amber }
   }
@@ -376,7 +376,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -387,7 +387,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -398,7 +398,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -409,7 +409,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -420,7 +420,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -431,7 +431,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -442,7 +442,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -453,7 +453,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -464,7 +464,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -475,7 +475,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -486,7 +486,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -497,7 +497,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -508,7 +508,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -519,7 +519,7 @@ model {
     metadata {
       status "unverified"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color slate }
   }
@@ -530,7 +530,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -541,7 +541,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -552,7 +552,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -563,7 +563,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -574,7 +574,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -585,7 +585,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -596,7 +596,7 @@ model {
     metadata {
       status "unverified"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color slate }
   }
@@ -607,7 +607,7 @@ model {
     metadata {
       status "unverified"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color slate }
   }
@@ -618,7 +618,7 @@ model {
     metadata {
       status "unverified"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color slate }
   }
@@ -629,7 +629,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -640,7 +640,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -651,7 +651,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -662,7 +662,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -673,7 +673,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -684,7 +684,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -695,7 +695,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -706,7 +706,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -717,7 +717,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -728,7 +728,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -739,7 +739,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -750,7 +750,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -761,7 +761,7 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
   }
@@ -772,9 +772,20 @@ model {
     metadata {
       status "current"
       owner "Platform Engineering · reviewed in source; owner content review pending"
-      review "2026-11-15 · GitLab onboarding live milestone; other observations retain earlier evidence"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
     }
     style { color green }
+  }
+  janusPreview = system "Janus admin simulation preview" {
+    #unverified
+    description "UNVERIFIED: SOURCE-ONLY: Same-origin fixture simulation behind existing Portal session verification and independent platform-admin authorization. GET/HEAD preview and runtime assets only; no operational approval, provider dispatch or live mutation. Cross-tab sign-out notification is advisory, not a credential or revocation mechanism."
+    link https://github.com/perkforge/perkforge-portal/blob/5a889f4badf3a31dcf06b3ce008e0539c9f8d8ee/docs/portal-36-janus.md "Source / evidence limits"
+    metadata {
+      status "unverified"
+      owner "Platform Engineering · reviewed in source; owner content review pending"
+      review "2026-12-08 · Janus source-only review; runtime observations retain earlier evidence"
+    }
+    style { color slate }
   }
   platform.flux -> platform.bigbang "UNVERIFIED: reconciles selected package configuration" { #unverified }
   platform.bigbang -> platform.rke2 "UNVERIFIED: defines curated packages on Kubernetes" { #unverified }
@@ -867,6 +878,8 @@ model {
   glKcOperator -> glKcReader "CURRENT: FGAP/client setup and bounded probes; operator session ended" { #current }
   gitops -> glFoundationOwner "CURRENT: Exact foundation adoption and guarded ownership verified" { #current }
   glFoundationOwner -> glRuntime "CURRENT: Root-owned RBAC templates bound named reconciliation privileges" { #current }
+  platformAuthority -> janusPreview "UNVERIFIED: SOURCE-ONLY: independent admin admission to fixture preview" { #unverified }
+  portal -> janusPreview "UNVERIFIED: SOURCE-ONLY: same-origin session and best-effort sign-out UI synchronization" { #unverified }
 }
 views {
   view identityLifecycle {
@@ -884,7 +897,7 @@ views {
   view humanIdentity {
     title "People & application access"
     description "Authentication, platform authority and tenant scope are separate. Each app must enforce its native access model."
-    include human, platformAuthority, tenantAuthority, appAuth, pki
+    include human, platformAuthority, tenantAuthority, appAuth, pki, portal, janusPreview
     autoLayout LeftRight
   }
   view workloadIdentity {
@@ -896,7 +909,7 @@ views {
   view activeIdentity {
     title "Current identity observations"
     description "A reviewed operational snapshot, not automatic discovery. Consult the dated evidence and distinguish active, staged and source-only identities."
-    include platformAuthority, baoIdentity, esoIdentity, deploymentPublisher, incidentPublisher, mattermostOperator, portalInventory, runtimeIdentity, cloudTrust
+    include platformAuthority, baoIdentity, esoIdentity, deploymentPublisher, incidentPublisher, mattermostOperator, portalInventory, runtimeIdentity, cloudTrust, portal, janusPreview
     autoLayout LeftRight
   }
   view loggingIdentity {

@@ -27,6 +27,16 @@ future external resource trust.
    acceptance are both satisfied. If a runtime change precedes its Portal release,
    explicitly report the temporary documentation gap; do not call the work done.
 
+## Janus admin preview and local sign-out (source-only, 2026-12-08)
+
+[Portal PR 38](https://github.com/perkforge/perkforge-portal/pull/38) adds a separate same-origin Janus simulation document. The existing Portal BFF verifies the cookie-backed session and requires both the `platform-admins` access policy and exact signed `/platform/admins` group for GET/HEAD admission, including the canonical redirect and fixed runtime assets. Tenant roles alone and bearer-only requests do not authorize preview access. The session's `janusAllowed` projection controls navigation only; server-side admission remains authoritative. Existing Portal credential custody, tenant boundaries and CSRF-protected local logout are preserved.
+
+Janus uses synthetic fixtures only: simulated assignments and decision cards are not authenticated operational provenance or approval. No provider dispatch, live mutation, new credential, server persistence or operational grant is introduced. Free text and workflow edits stay in memory; only closed fixture plan preferences and separate layout preferences persist.
+
+Successful local logout from either document sends a best-effort same-origin BroadcastChannel sign-out notification without session material. Receiving tabs gate or clear their UI and return home; the message does not authorize requests, revoke server sessions or sign out of Keycloak. The existing logout endpoint removes the local server session and cookie. Janus also checks session admission periodically and on foreground return, gates interaction during checks, handles expiry and clears the document on pagehide; restored pages reload. Fixture plan cleanup is best effort, with layout kept separate. Failed logout remains gated rather than claiming success; already downloaded content cannot be retroactively revoked.
+
+Evidence is bounded to the source and local checks described in [the Janus fixture document](portal-36-janus.md): route/session denial tests, synthetic presentation-only browser checks and local image smoke. Integrated browser sign-out, expiry, foreground/back navigation, cross-sign-in storage and deployed CSP/MIME behavior remain pending. No live rollout or identity acceptance is inferred; release acceptance remains HOLD. Earlier dated runtime observations are unchanged.
+
 ## Guard and limits
 
 Portal PR CI checks all server sources plus the main authentication shell and enrollment UI, and

@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.0](https://github.com/perkforge/perkforge-portal/compare/v0.7.1...v0.8.0) (2026-12-09)
+
+
+### Features
+
+* integrate Janus offline lifecycle preview in Portal ([#38](https://github.com/perkforge/perkforge-portal/issues/38)) ([c0a44e2](https://github.com/perkforge/perkforge-portal/commit/c0a44e27debb25490ba821fde649f77edcc4f041))
+
 ## [0.7.1](https://github.com/perkforge/perkforge-portal/compare/v0.7.0...v0.7.1) (2026-11-14)
 
 
